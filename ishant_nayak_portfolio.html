@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The personal portfolio of Ishant Nayak.">
+  <title>Ishant Nayak | Personal Portfolio</title>
+  <style>
+    :root {
+      --gold: #d6b46a;
+      --gold-light: #f3dfaa;
+      --ink: #080808;
+      --panel: #11100e;
+      --muted: #b9b3a6;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: #f8f5ed; background:
+        radial-gradient(ellipse at 80% 5%, rgba(174,130,48,.13), transparent 34%),
+        radial-gradient(ellipse at 8% 45%, rgba(174,130,48,.07), transparent 30%),
+        repeating-linear-gradient(135deg, rgba(255,255,255,.012) 0 1px, transparent 1px 5px),
+        var(--ink);
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1100px, 90%); margin: auto; }
+    header {
+      position: sticky; top: 0; z-index: 5;
+      background: rgba(8,8,8,.86); backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(214,180,106,.22);
+    }
+    nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { color: var(--gold-light); font-family: Georgia, serif; font-size: 1.25rem; letter-spacing: .12em; }
+    .links { display: flex; flex-wrap: wrap; gap: 22px; color: #d7d0c2; font-size: .9rem; }
+    .links a:hover { color: var(--gold-light); }
+    .hero { min-height: 78vh; display: grid; align-items: center; padding: 90px 0 80px; }
+    .eyebrow { color: var(--gold); letter-spacing: .28em; text-transform: uppercase; font-size: .75rem; font-weight: 700; }
+    h1 { margin: 16px 0; font:  clamp(3.2rem, 9vw, 6.8rem)/.98 Georgia, serif; letter-spacing: -.045em; }
+    h1 span { display: block; color: var(--gold-light); }
+    .intro { max-width: 590px; color: var(--muted); font-size: 1.08rem; }
+    .actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 30px; }
+    .btn { padding: 12px 21px; border: 1px solid var(--gold); border-radius: 3px; font-weight: 700; font-size: .88rem; }
+    .btn.primary { color: #15110a; background: linear-gradient(135deg, #f0d99e, #b88b3e); }
+    .btn:hover { transform: translateY(-2px); }
+    section { padding: 76px 0; border-top: 1px solid rgba(214,180,106,.16); }
+    .section-title { color: var(--gold-light); font: clamp(2rem, 5vw, 3rem) Georgia, serif; margin: 8px 0 28px; }
+    .about-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 40px; align-items: start; }
+    .about-copy { color: var(--muted); max-width: 650px; }
+    .panel { padding: 25px; background: linear-gradient(145deg, rgba(255,255,255,.045), rgba(214,180,106,.035)); border: 1px solid rgba(214,180,106,.25); box-shadow: 0 18px 55px rgba(0,0,0,.25); }
+    .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .fact small { display: block; color: var(--gold); text-transform: uppercase; letter-spacing: .12em; font-size: .68rem; }
+    .fact strong { font-weight: 600; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { min-height: 175px; padding: 24px; background: var(--panel); border: 1px solid rgba(214,180,106,.2); }
+    .card .number { color: var(--gold); font: 1.6rem Georgia, serif; }
+    .card h3 { margin: 12px 0 7px; color: #f3e7c9; font: 1.35rem Georgia, serif; }
+    .card p { color: var(--muted); font-size: .92rem; margin: 0; }
+    .note { color: #8f887b; font-size: .83rem; margin-top: 22px; }
+    .contact { text-align: center; }
+    .contact p { color: var(--muted); }
+    footer { padding: 24px 0; border-top: 1px solid rgba(214,180,106,.18); color: #8f887b; font-size: .82rem; text-align: center; }
+    @media (max-width: 720px) {
+      .links { gap: 12px; font-size: .8rem; }
+      .about-grid, .cards { grid-template-columns: 1fr; }
+      .hero { min-height: 70vh; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <a class="brand" href="#home">IN.</a>
+      <div class="links">
+        <a href="#about">About</a><a href="#interests">Interests</a><a href="#goals">Goals</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="home" style="border:0">
+      <div>
+        <div class="eyebrow">Personal Portfolio</div>
+        <h1>Ishant <span>Nayak.</span></h1>
+        <p class="intro">A curious student with a creative mindset, a passion for learning, and the ambition to turn big ideas into meaningful work.</p>
+        <div class="actions">
+          <a class="btn primary" href="#about">Discover More</a>
+          <a class="btn" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="eyebrow">A little about me</div>
+        <h2 class="section-title">The person behind the name.</h2>
+        <div class="about-grid">
+          <p class="about-copy">Hello! I'm Ishant Nayak. I'm a student who enjoys exploring new ideas, building skills, and discovering what I can create. I believe every day is an opportunity to learn something new and take one step closer to my goals.</p>
+          <div class="panel facts">
+            <div class="fact"><small>Name</small><strong>Ishant Nayak</strong></div>
+            <div class="fact"><small>Role</small><strong>Student</strong></div>
+            <div class="fact"><small>Age</small><strong>14</strong></div>
+            <div class="fact"><small>Mindset</small><strong>Always learning</strong></div>
+          </div>
+        </div>
+        <p class="note">Privacy tip: before publishing this site publicly, consider removing your exact age and any personal contact details.</p>
+      </div>
+    </section>
+
+    <section id="interests">
+      <div class="wrap">
+        <div class="eyebrow">What inspires me</div>
+        <h2 class="section-title">Interests & strengths.</h2>
+        <div class="cards">
+          <article class="card"><div class="number">01</div><h3>Learning</h3><p>Exploring new subjects, asking questions, and growing through knowledge.</p></article>
+          <article class="card"><div class="number">02</div><h3>Creativity</h3><p>Thinking in fresh ways and turning ideas into something original.</p></article>
+          <article class="card"><div class="number">03</div><h3>Technology</h3><p>Discovering digital tools and learning how things work.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="goals">
+      <div class="wrap">
+        <div class="eyebrow">Looking ahead</div>
+        <h2 class="section-title">Big goals. Steady progress.</h2>
+        <div class="panel">
+          <p class="about-copy" style="margin:0">My goal is to keep improving, stay curious, and build projects that reflect my creativity and effort. This portfolio is the beginning — I'll keep updating it as I learn and achieve more.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <div class="eyebrow">Let's connect</div>
+        <h2 class="section-title">Thanks for visiting.</h2>
+        <p>Have a project idea or something interesting to share?</p>
+        <a class="btn primary" href="https://mail.google.com/mail/?view=cm&fs=1&to=ishantnayak510%40gmail.com" target="_blank" rel="noopener noreferrer">Email Me on Gmail</a>
+        <p class="note">This opens a new Gmail compose window addressed to ishantnayak510@gmail.com. Since this is a public portfolio, check with a parent or guardian before publishing your email address.</p>
+      </div>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> Ishant Nayak · Personal Portfolio</footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
